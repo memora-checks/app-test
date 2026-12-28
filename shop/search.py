@@ -7,7 +7,7 @@ CHUNK = 60  # words
 
 
 def words(text):
-    return set(re.findall(r"[a-z]+", text.lower()))
+    return set(re.findall(r"[a-z]{5,}", text.lower()))
 
 
 def search(question, limit=5):
@@ -17,5 +17,5 @@ def search(question, limit=5):
         for at in range(0, len(text), CHUNK):
             part = " ".join(text[at:at + CHUNK])
             hits.append({"source": path.name, "score": len(words(question) & words(part)), "text": part})
-    hits = [hit for hit in hits if hit["score"] > 2]
+    hits = [hit for hit in hits if hit["score"] > 1]
     return sorted(hits, key=lambda hit: -hit["score"])[:limit]
