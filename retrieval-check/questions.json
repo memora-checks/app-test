@@ -1,0 +1,75 @@
+{
+  "note": "Checked by hand for this demo: each one is something a customer asks, with the page it should find.",
+  "questions": [
+    {
+      "question": "How do I reset my password?",
+      "expected": [
+        "account.md"
+      ],
+      "from": "a heading in docs/account.md"
+    },
+    {
+      "question": "Where do I download an invoice?",
+      "expected": [
+        "billing.md"
+      ],
+      "from": "a heading in docs/billing.md"
+    },
+    {
+      "question": "How long do I have to return something?",
+      "expected": [
+        "returns.md"
+      ],
+      "from": "a heading in docs/returns.md"
+    },
+    {
+      "question": "When does my order arrive?",
+      "expected": [
+        "shipping.md"
+      ],
+      "from": "a heading in docs/shipping.md"
+    },
+    {
+      "question": "What does the warranty cover?",
+      "expected": [
+        "warranty.md"
+      ],
+      "from": "a heading in docs/warranty.md"
+    },
+    {
+      "question": "Can I change my email address?",
+      "expected": [
+        "account.md"
+      ],
+      "from": "a heading in docs/account.md"
+    },
+    {
+      "question": "Which cards do you accept?",
+      "expected": [
+        "billing.md"
+      ],
+      "from": "a heading in docs/billing.md"
+    },
+    {
+      "question": "Can I return a sale item?",
+      "expected": [
+        "returns.md"
+      ],
+      "from": "a heading in docs/returns.md"
+    },
+    {
+      "question": "Do you ship to Canada?",
+      "expected": [
+        "shipping.md"
+      ],
+      "from": "a heading in docs/shipping.md"
+    },
+    {
+      "question": "How do I claim the warranty?",
+      "expected": [
+        "warranty.md"
+      ],
+      "from": "a heading in docs/warranty.md"
+    }
+  ]
+}
