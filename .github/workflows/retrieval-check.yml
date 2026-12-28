@@ -1,0 +1,9 @@
+name: Retrieval check
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  retrieval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: danielfullsite/memora-checks@v0.1.20
